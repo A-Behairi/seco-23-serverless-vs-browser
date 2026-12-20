@@ -1,0 +1,12 @@
+{
+  "name": "seco-23-serverless-vs-browser",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --filter site dev",
+    "build": "pnpm --filter site build",
+    "preview": "pnpm --filter site preview"
+  }
+}

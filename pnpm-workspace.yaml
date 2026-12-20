@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+
+allowBuilds:
+  '@parcel/watcher': false
+  core-js: true
+  esbuild: true
+
+# @eodash/eodash depends on "animated-details" from a GitHub gist, which is not on npm.
+blockExoticSubdeps: false

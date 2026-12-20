@@ -1,0 +1,23 @@
+# Node
+node_modules/
+dist/
+**/.vitepress/cache/
+**/.vitepress/dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data is mirrored into MinIO, never committed
+*.parquet
+data/
+
+# OS / editor
+.DS_Store
+.idea/
