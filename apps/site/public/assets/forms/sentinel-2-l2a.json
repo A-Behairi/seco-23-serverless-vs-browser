@@ -1,10 +1,10 @@
 {
   "type": "object",
+  "description": "Runs on the tile of the scene you opened.",
   "required": ["analysis", "date_start", "date_end"],
   "properties": {
     "analysis": {
       "title": "Analysis",
-      "description": "Runs on the tile of the scene you opened.",
       "type": "string",
       "enum": ["scenes", "monthly", "multiyear"],
       "options": {
