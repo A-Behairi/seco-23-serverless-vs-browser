@@ -1,8 +1,8 @@
 export type QueryTemplate = "scenes_by_tile_month" | "regional_monthly_stats" | "multiyear_stats";
 
 export interface QueryParams {
-  /** [minLon, minLat, maxLon, maxLat] in EPSG:4326 */
-  bbox: [number, number, number, number];
+  /** Sentinel-2 tile as in the STAC `grid:code`, e.g. "MGRS-33UXP" */
+  tile: string;
   /** ISO date */
   date_start: string;
   /** ISO date */

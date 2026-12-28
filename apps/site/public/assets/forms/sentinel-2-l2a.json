@@ -1,26 +1,16 @@
 {
   "type": "object",
-  "required": ["analysis", "bbox", "date_start", "date_end"],
+  "required": ["analysis", "date_start", "date_end"],
   "properties": {
     "analysis": {
       "title": "Analysis",
+      "description": "Runs on the tile of the scene you opened.",
       "type": "string",
       "enum": ["scenes", "monthly", "multiyear"],
       "options": {
         "enum_titles": ["Scenes in a month", "Monthly statistics", "Multi-year statistics"]
       },
       "default": "scenes"
-    },
-    "bbox": {
-      "title": "Area of interest",
-      "type": "array",
-      "format": "bounding-box",
-      "options": {
-        "drawtools": {
-          "for": "eox-map#main",
-          "projection": "EPSG:4326"
-        }
-      }
     },
     "date_start": {
       "title": "Start date",
