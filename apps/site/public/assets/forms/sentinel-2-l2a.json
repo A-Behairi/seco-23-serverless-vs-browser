@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": ["analysis", "bbox", "date_start", "date_end"],
+  "properties": {
+    "analysis": {
+      "title": "Analysis",
+      "type": "string",
+      "enum": ["scenes", "monthly", "multiyear"],
+      "options": {
+        "enum_titles": ["Scenes in a month", "Monthly statistics", "Multi-year statistics"]
+      },
+      "default": "scenes"
+    },
+    "bbox": {
+      "title": "Area of interest",
+      "type": "array",
+      "format": "bounding-box",
+      "options": {
+        "drawtools": {
+          "for": "eox-map#main",
+          "projection": "EPSG:4326"
+        }
+      }
+    },
+    "date_start": {
+      "title": "Start date",
+      "type": "string",
+      "format": "date",
+      "default": "2026-11-01"
+    },
+    "date_end": {
+      "title": "End date",
+      "type": "string",
+      "format": "date",
+      "default": "2026-11-30"
+    }
+  }
+}

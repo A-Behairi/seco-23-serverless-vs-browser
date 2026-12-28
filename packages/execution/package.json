@@ -1,0 +1,5 @@
+{
+  "name": "@seco23/execution",
+  "type": "module",
+  "exports": "./src/index.ts"
+}

@@ -2,15 +2,18 @@
 layout: page
 ---
 
-<script setup>
+<script setup lang="ts">
 import { onMounted } from "vue";
-import { withBase } from "vitepress";
+import { createExplorerConfig } from "./config";
+import { selectDataset } from "./select-dataset";
 
-// Loaded here instead of in the theme so home and docs pages stay light; eodash also needs `window`, which SSR lacks.
-onMounted(() => import("@eodash/eodash/webcomponent"));
+onMounted(() => {
+  selectDataset();
+  import("@eodash/eodash/webcomponent");
+});
 </script>
 
-<!-- <eo-dash
+<eo-dash
   style="display: block; height: calc(100dvh - var(--vp-nav-height))"
-  :config="withBase('/configs/explorer.js')"
-/> -->
+  :config.prop="createExplorerConfig"
+/>

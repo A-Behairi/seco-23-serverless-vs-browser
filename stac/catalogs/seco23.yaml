@@ -1,0 +1,7 @@
+id: seco23
+title: Client or Serverless
+description: Sentinel-2 L2A coverage analysis whose queries run in the browser or in a serverless function.
+endpoint: http://localhost:5173/stac/seco23/
+assets_endpoint: http://localhost:5173/assets
+collections:
+  - sentinel-2-l2a

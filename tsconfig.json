@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"]
+  },
+  "include": [
+    "apps/site/explorer",
+    "apps/site/.vitepress/config.mts",
+    "apps/site/.vitepress/theme",
+    "packages/*/src"
+  ]
+}

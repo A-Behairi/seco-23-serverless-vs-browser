@@ -7,7 +7,8 @@
     "preview": "vitepress preview"
   },
   "dependencies": {
-    "@eodash/eodash": "^5.10.0",
+    "@eodash/eodash": "https://pkg.pr.new/@eodash/eodash@551",
+    "@seco23/execution": "workspace:*",
     "vue": "^3.5.48"
   },
   "devDependencies": {

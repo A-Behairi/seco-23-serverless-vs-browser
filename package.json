@@ -1,12 +1,20 @@
 {
   "name": "seco-23-serverless-vs-browser",
   "type": "module",
-  "engines": {
-    "node": ">=24"
-  },
   "scripts": {
     "dev": "pnpm --filter site dev",
     "build": "pnpm --filter site build",
-    "preview": "pnpm --filter site preview"
+    "preview": "pnpm --filter site preview",
+    "check": "oxlint --type-aware --type-check && oxfmt --check",
+    "format": "oxfmt",
+    "catalog": "cd stac && uv run eodash_catalog -o ../apps/site/public/stac"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }

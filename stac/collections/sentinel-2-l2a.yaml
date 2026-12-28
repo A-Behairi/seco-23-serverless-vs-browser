@@ -1,0 +1,40 @@
+Name: sentinel-2-l2a
+Title: Sentinel-2 L2A coverage
+Subtitle: Scene availability and cloud cover
+Description: Scene availability and cloud cover of Sentinel-2 L2A over an area and period, computed from the Planetary Computer scene index. Each query runs either in the browser or in a serverless function, decided per query.
+Themes:
+  - land
+Tags:
+  - Sentinel-2
+  - cloud cover
+  - coverage
+DataSource:
+  Spaceborne:
+    Satellite:
+      - Sentinel-2A
+      - Sentinel-2B
+      - Sentinel-2C
+    Sensor:
+      - MSI
+Agency:
+  - ESA
+Provider:
+  - Name: Microsoft Planetary Computer
+    Url: https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a
+    Roles:
+      - host
+License:
+  - Url: https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice
+    Title: Copernicus Sentinel data terms
+Resources:
+  - Name: Collection-only
+    OverwriteBBox: [-180, -90, 180, 90]
+Process:
+  Name: coverage-analysis
+  JsonForm: forms/sentinel-2-l2a.json
+  EndPoints:
+    - Identifier: coverage
+      Url: http://query-fn.default.127.0.0.1.sslip.io/query
+      Method: POST
+      EndPoint: execution
+      Type: application/json
