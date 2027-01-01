@@ -6,13 +6,15 @@
     "build": "pnpm --filter site build",
     "preview": "pnpm --filter site preview",
     "check": "oxlint --type-aware --type-check && oxfmt --check",
+    "test": "vitest run",
     "format": "oxfmt",
     "catalog": "cd stac && uv run eodash_catalog -o ../apps/site/public/stac"
   },
   "devDependencies": {
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
-    "oxlint-tsgolint": "^7.1.2000"
+    "oxlint-tsgolint": "^7.1.2000",
+    "vitest": "^3.2.7"
   },
   "engines": {
     "node": ">=24"

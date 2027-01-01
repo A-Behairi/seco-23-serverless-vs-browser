@@ -1,0 +1,23 @@
+{
+  "engineDownloadBytes": 6220268,
+  "engineInitMs": 300,
+  "coldStartMs": 1500,
+  "coldInitMs": 1000,
+  "workingSetFactor": 3,
+  "memoryShare": 0.25,
+  "initialNetwork": { "bytesPerMs": 2500, "rttMs": 50 },
+  "scan": {
+    "scenes_by_tile_month": {
+      "browser": { "fixedMs": 135, "msPerMB": 46.9 },
+      "serverless": { "fixedMs": 90, "msPerMB": 31.25 }
+    },
+    "regional_monthly_stats": {
+      "browser": { "fixedMs": 135, "msPerMB": 46.9 },
+      "serverless": { "fixedMs": 90, "msPerMB": 31.25 }
+    },
+    "multiyear_stats": {
+      "browser": { "fixedMs": 135, "msPerMB": 46.9 },
+      "serverless": { "fixedMs": 90, "msPerMB": 31.25 }
+    }
+  }
+}

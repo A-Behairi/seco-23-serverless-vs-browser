@@ -78,4 +78,5 @@ Dependency build scripts are already approved in `pnpm-workspace.yaml` (`allowBu
 | `pnpm preview` | Serve the production build locally                                                       |
 | `pnpm catalog` | Generate the STAC catalog the explorer reads (requires [uv](https://docs.astral.sh/uv/)) |
 | `pnpm check`   | Lint, type check and check formatting                                                    |
+| `pnpm test`    | Run the unit tests                                                                       |
 | `pnpm format`  | Format all files                                                                         |
